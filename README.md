@@ -1,94 +1,132 @@
-<!-- Profile README for Paula03design -->
 <div align="center">
 
-# Joriz Pauline Nebrija
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/profile-banner.svg" alt="Joriz Pauline Nebrija — Operations and Remote Support" width="100%">
 
-### OPERATIONS · REMOTE SUPPORT · VIRTUAL ASSISTANCE
+<br>
 
-*Bringing structure, accuracy, and dependable support to every operation.*
-
-<a href="https://paula03design.github.io/">
-  <img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-B49355?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View portfolio">
-</a>
-<a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/">
-  <img src="https://img.shields.io/badge/LINKEDIN-34312C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="mailto:jorizpaulinenebrija@yahoo.com">
-  <img src="https://img.shields.io/badge/EMAIL-B49355?style=for-the-badge&logo=yahoomail&logoColor=white" alt="Email">
-</a>
+<a href="https://paula03design.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-AD9250?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/"><img src="https://img.shields.io/badge/LINKEDIN-34312C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:jorizpaulinenebrija@yahoo.com"><img src="https://img.shields.io/badge/EMAIL-AD9250?style=for-the-badge&logo=yahoomail&logoColor=white" alt="Email"></a>
 
 </div>
 
 ---
 
-## About
+### Hello there 👋
 
-I’m an operations professional with **10+ years of experience** in banking and contact center environments. My background includes team performance management, process communication, reporting, transition support, escalation handling, and operational coordination.
+I’m **Joriz Pauline Nebrija** — an operations professional with **10+ years of experience** in banking and contact center environments.
 
-I’m bringing that experience into **corporate remote support and virtual assistance**, with a focus on organized workflows, clear communication, accurate reporting, and dependable follow-through.
+My background includes team leadership, performance monitoring, process communication, reporting, transition support, escalation handling, and operational coordination. I’m now bringing that experience into **corporate remote support and virtual assistance**.
+
+I enjoy creating order from busy workflows, keeping information organized, and helping people and teams stay on top of their priorities.
 
 <div align="center">
 
-| 10+ years | 18 specialists | Remote-ready |
+| **10+ YEARS** | **18 SPECIALISTS** | **REMOTE-READY** |
 |:---:|:---:|:---:|
-| Banking & operations experience | Team leadership experience | Building practical digital work samples |
+| Banking & operations | Team leadership | Practical digital work samples |
 
 </div>
 
-## What I bring
+---
 
-| Corporate Remote Support | Virtual Assistant Support |
-|---|---|
-| Operations coordination | Administrative assistance |
-| Team and performance tracking | Data entry and spreadsheet organization |
-| Reporting and documentation | Online research |
-| Process updates and quality checks | Travel research and itinerary planning |
-| Customer and stakeholder support | Presentation and Canva support |
+## ✦ What I do
 
-## Selected projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-*Portfolio demonstrations using fictional or illustrative information. These are practice projects, not client work or employer deliverables.*
+### Corporate Remote Support
+
+- Operations coordination
+- Team and performance tracking
+- Reporting and documentation
+- Process updates and quality checks
+- Customer and stakeholder support
+
+</td>
+<td width="50%" valign="top">
+
+### Virtual Assistant Support
+
+- Administrative assistance
+- Data entry and spreadsheet organization
+- Online research
+- Travel research and itinerary planning
+- Presentation and Canva support
+
+</td>
+</tr>
+</table>
+
+## ✦ Featured work
+
+<sub>Portfolio demonstrations using fictional or illustrative information. These are practice projects, not client work or employer deliverables.</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 01 · Travel Research & Itinerary
 
-A Travel VA case study covering email management, cruise research, destination comparisons, itinerary planning, and travel administration. Includes a sample workflow and research checklist for US-based client scenarios.
+Travel VA case study covering email management, cruise research, destination comparisons, itinerary planning, and travel administration.
 
-**[Explore the Travel VA project →](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/travel-itinerary)**
+<a href="https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/travel-itinerary">Explore the Travel VA project →</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 02 · Remote-Work Niche Research
 
-A global-versus-Philippines comparison of 10 remote-work niches. The research reviews demand signals, earning potential, competition indicators, and Philippine market advantage, with transparent scoring and evidence limitations.
+A global-versus-Philippines comparison of 10 remote-work niches, including demand signals, earning potential, competition indicators, and market advantage.
 
-**[Explore the research project →](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/remote-work-niche-research)** · **[Read the full research report →](https://agent.tinyfish.ai/research/01a24503-e832-7742-b371-09a431cd5597)**
+<a href="https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/remote-work-niche-research">Explore the research →</a><br>
+<a href="https://agent.tinyfish.ai/research/01a24503-e832-7742-b371-09a431cd5597">Read the full report →</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
 ### 03 · Virtual Assistant Task Tracker
 
 A sample workflow for organizing tasks, monitoring deadlines, tracking status, and keeping follow-ups visible.
 
-**[Explore the task tracker →](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/va-task-tracker)**
+<a href="https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/va-task-tracker">Explore the task tracker →</a>
 
-## Professional experience
+</td>
+</tr>
+</table>
 
-- **JPMorgan Chase & Co. — Cross Skill Supervisor (2016–Present)**
-  - Support performance management for new and tenured specialists.
-  - Review and communicate process updates.
-  - Prepare monthly call evaluation reports for the Philippines and India.
-  - Lead and support a team of 18 specialists.
-- **Convergys, Davao — Team Support Specialist (2015–2016)**
-  - Supported transition and nesting activities, escalations, and employee engagement.
-- **Convergys One, Manila — Contact Center Operations (2011–2014)**
-  - Worked on exceptions tracking and supported the Super Billing Team.
+## ✦ Professional journey
 
-## Education
+**JPMorgan Chase & Co.** · Cross Skill Supervisor · 2016–Present
+
+- Support performance management for new and tenured specialists.
+- Review and communicate process updates.
+- Prepare monthly call evaluation reports for the Philippines and India.
+- Lead and support a team of 18 specialists.
+
+**Convergys, Davao** · Team Support Specialist · 2015–2016
+
+- Supported transition and nesting activities, escalations, and employee engagement.
+
+**Convergys One, Manila** · Contact Center Operations · 2011–2014
+
+- Worked on exceptions tracking and supported the Super Billing Team.
+
+## ✦ Education
 
 - **BSED, Major in English** — Holy Trinity College of General Santos City
 - **BS in Nursing** — Notre Dame of Kidapawan College
 
-## Tools & developing skills
+## ✦ Tools & skills
 
-**Tools:** Microsoft Excel (intermediate) · PowerPoint · Canva · ChatGPT · Tableau (beginner)
+**Tools**  
+Microsoft Excel (intermediate) · PowerPoint · Canva · ChatGPT · Tableau (beginner)
 
-**Focus areas:** Operations support · Administrative coordination · Reporting · Online research · Data organization · Travel planning · SEO fundamentals
+**Focus areas**  
+Operations support · Administrative coordination · Reporting · Online research · Data organization · Travel planning · SEO fundamentals
 
 I continue to build practical skills through independent projects and hands-on learning.
 
