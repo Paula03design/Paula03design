@@ -36,6 +36,8 @@ These are practice demonstrations using fictional or illustrative information, n
 - [Travel Research & Itinerary](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/travel-itinerary)
 - [Global vs. Philippines Remote-Work Niche Research](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/remote-work-niche-research) — a 10-niche market comparison with opportunity scoring, source notes, and evidence limitations.
 
+  **Project presentation:** This research compares ten remote-work career niches across the global market and the Philippines. It reviews demand signals, earning potential, competition indicators, and local market advantages to identify areas with stronger opportunity. The analysis highlights data analytics and reporting, SEO, and bookkeeping as promising areas to explore, while explaining the limitations of available job-posting and profile data. The project demonstrates my ability to organize research, compare evidence, interpret trends, and communicate findings clearly.
+
 ## Let's Connect
 
 <p align="center">
