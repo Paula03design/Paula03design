@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/galaxy-profile-banner.svg" alt="Joriz Pauline Nebrija | Operations and Remote Support" width="100%">
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/Golden%20Spiral%20Galaxy%20in%20Cosmic%20Nebula.png" alt="Joriz Pauline Nebrija | Operations and Remote Support" width="100%">
 
 <br>
 
