@@ -4,11 +4,11 @@
 
 <br>
 
-<a href="https://paula03design.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-B69A68?style=flat-square&logo=googlechrome&logoColor=171715" alt="Portfolio"></a>
+<a href="https://paula03design.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-D5A3AE?style=flat-square&logo=googlechrome&logoColor=171715" alt="Portfolio"></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/"><img src="https://img.shields.io/badge/LINKEDIN-393832?style=flat-square&logo=linkedin&logoColor=F2EEE6" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/"><img src="https://img.shields.io/badge/LINKEDIN-44353A?style=flat-square&logo=linkedin&logoColor=F2EEE6" alt="LinkedIn"></a>
 &nbsp;
-<a href="mailto:jorizpaulinenebrija@yahoo.com"><img src="https://img.shields.io/badge/EMAIL-B69A68?style=flat-square&logo=yahoomail&logoColor=171715" alt="Email"></a>
+<a href="mailto:jorizpaulinenebrija@yahoo.com"><img src="https://img.shields.io/badge/EMAIL-D5A3AE?style=flat-square&logo=yahoomail&logoColor=171715" alt="Email"></a>
 
 </div>
 
@@ -22,9 +22,9 @@ I’m now bringing that experience into **corporate remote support and virtual a
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/10%2B_YEARS-B69A68?style=flat-square&labelColor=282722&color=B69A68" alt="10 plus years">
-<img src="https://img.shields.io/badge/18_SPECIALISTS-B69A68?style=flat-square&labelColor=282722&color=B69A68" alt="18 specialists">
-<img src="https://img.shields.io/badge/REMOTE_SUPPORT-B69A68?style=flat-square&labelColor=282722&color=B69A68" alt="Remote support">
+<img src="https://img.shields.io/badge/10%2B_YEARS-D5A3AE?style=flat-square&labelColor=282722&color=D5A3AE" alt="10 plus years">
+<img src="https://img.shields.io/badge/18_SPECIALISTS-D5A3AE?style=flat-square&labelColor=282722&color=D5A3AE" alt="18 specialists">
+<img src="https://img.shields.io/badge/REMOTE_SUPPORT-D5A3AE?style=flat-square&labelColor=282722&color=D5A3AE" alt="Remote support">
 
 <sub>Banking & operations experience · Team leadership · Practical digital work samples</sub>
 
@@ -142,9 +142,9 @@ I continue to build practical skills through independent projects and hands-on l
 
 Open to **corporate remote opportunities** and **virtual assistant projects** where organization, accuracy, communication, and accountability matter.
 
-<a href="https://paula03design.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-B69A68?style=flat-square&logo=googlechrome&logoColor=171715" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/"><img src="https://img.shields.io/badge/LINKEDIN-393832?style=flat-square&logo=linkedin&logoColor=F2EEE6" alt="LinkedIn"></a>
-<a href="mailto:jorizpaulinenebrija@yahoo.com"><img src="https://img.shields.io/badge/EMAIL-B69A68?style=flat-square&logo=yahoomail&logoColor=171715" alt="Email"></a>
+<a href="https://paula03design.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-D5A3AE?style=flat-square&logo=googlechrome&logoColor=171715" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/"><img src="https://img.shields.io/badge/LINKEDIN-44353A?style=flat-square&logo=linkedin&logoColor=F2EEE6" alt="LinkedIn"></a>
+<a href="mailto:jorizpaulinenebrija@yahoo.com"><img src="https://img.shields.io/badge/EMAIL-D5A3AE?style=flat-square&logo=yahoomail&logoColor=171715" alt="Email"></a>
 
 <sub>Professional experience and education are summarized from my resume. Sample projects use fictional or illustrative information and contain no confidential employer or customer data.</sub>
 
