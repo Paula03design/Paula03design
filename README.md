@@ -14,7 +14,7 @@
 
 ---
 
-## PROFILE
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/profile.svg" alt="PROFILE" width="100%">
 
 I’m an operations professional with **10+ years of experience** in banking and contact-center environments. My background includes team leadership, performance monitoring, process communication, reporting, transition support, escalation handling, and operational coordination.
 
@@ -32,7 +32,7 @@ I’m now bringing that experience into **corporate remote support and virtual a
 
 <img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-## AREAS OF SUPPORT
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/areas-of-support.svg" alt="AREAS OF SUPPORT" width="100%">
 
 <table>
 <tr>
@@ -63,11 +63,11 @@ I’m now bringing that experience into **corporate remote support and virtual a
 
 <img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-## SELECTED WORK
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/selected-work.svg" alt="SELECTED WORK" width="100%">
 
 <sub>Independent portfolio demonstrations using fictional or illustrative information. These are practice projects, not client engagements or employer deliverables.</sub>
 
-### 01 / TRAVEL RESEARCH & ITINERARY
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/01-travel-research-itinerary.svg" alt="01 / TRAVEL RESEARCH & ITINERARY" width="100%">
 
 A Travel VA case study covering email management, cruise research, destination comparisons, itinerary planning, and travel administration.
 
@@ -75,7 +75,7 @@ A Travel VA case study covering email management, cruise research, destination c
 
 <img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-### 02 / REMOTE-WORK NICHE RESEARCH
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/02-remote-work-niche-research.svg" alt="02 / REMOTE-WORK NICHE RESEARCH" width="100%">
 
 A global-versus-Philippines comparison of 10 remote-work niches, reviewing demand signals, earning potential, competition indicators, and market advantage.
 
@@ -84,7 +84,7 @@ A global-versus-Philippines comparison of 10 remote-work niches, reviewing deman
 
 <img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-### 03 / VIRTUAL ASSISTANT TASK TRACKER
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/03-virtual-assistant-task-tracker.svg" alt="03 / VIRTUAL ASSISTANT TASK TRACKER" width="100%">
 
 A sample workflow for organizing requests, monitoring deadlines, tracking progress, and keeping follow-ups visible.
 
@@ -92,7 +92,7 @@ A sample workflow for organizing requests, monitoring deadlines, tracking progre
 
 <img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-## PROFESSIONAL EXPERIENCE
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/professional-experience.svg" alt="PROFESSIONAL EXPERIENCE" width="100%">
 
 **JPMorgan Chase & Co.**  
 *Cross Skill Supervisor · 2016–Present*
@@ -114,7 +114,7 @@ A sample workflow for organizing requests, monitoring deadlines, tracking progre
 
 <img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-## EDUCATION
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/education.svg" alt="EDUCATION" width="100%">
 
 **BSED, Major in English**  
 Holy Trinity College of General Santos City
@@ -124,7 +124,7 @@ Notre Dame of Kidapawan College
 
 <img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-## TOOLS & CAPABILITIES
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/tools-capabilities.svg" alt="TOOLS & CAPABILITIES" width="100%">
 
 **TOOLS**  
 Microsoft Excel (intermediate) · PowerPoint · Canva · ChatGPT · Tableau (beginner)
@@ -138,7 +138,7 @@ I continue to build practical skills through independent projects and hands-on l
 
 <div align="center">
 
-## GET IN TOUCH
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/get-in-touch.svg" alt="GET IN TOUCH" width="100%">
 
 Open to **corporate remote opportunities** and **virtual assistant projects** where organization, accuracy, communication, and accountability matter.
 
