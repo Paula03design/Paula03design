@@ -34,6 +34,10 @@ I’m now bringing that experience into **corporate remote support and virtual a
 
 ## AREAS OF SUPPORT
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 **01 — CORPORATE REMOTE SUPPORT**
 
 - Operations coordination
@@ -42,6 +46,9 @@ I’m now bringing that experience into **corporate remote support and virtual a
 - Process updates and quality checks
 - Customer and stakeholder support
 
+</td>
+<td width="50%" valign="top">
+
 **02 — VIRTUAL ASSISTANCE**
 
 - Administrative assistance
@@ -49,6 +56,10 @@ I’m now bringing that experience into **corporate remote support and virtual a
 - Online research
 - Travel research and itinerary planning
 - Presentation and Canva support
+
+</td>
+</tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
