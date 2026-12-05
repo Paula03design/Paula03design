@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/Golden%20Spiral%20Galaxy%20in%20Cosmic%20Nebula.png" alt="Joriz Pauline Nebrija | Operations and Remote Support" width="100%">
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/new.png" alt="Joriz Pauline Nebrija | Operations and Remote Support" width="100%">
 
 <br>
 
@@ -9,16 +9,6 @@
 <a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/"><img src="https://img.shields.io/badge/LINKEDIN-44353A?style=flat-square&logo=linkedin&logoColor=F2EEE6" alt="LinkedIn"></a>
 &nbsp;
 <a href="mailto:jorizpaulinenebrija@yahoo.com"><img src="https://img.shields.io/badge/EMAIL-D5A3AE?style=flat-square&logo=yahoomail&logoColor=171715" alt="Email"></a>
-
-</div>
-
-<div align="center">
-
-# Joriz Pauline Nebrija
-
-**OPERATIONS · REMOTE SUPPORT · VIRTUAL ASSISTANCE**
-
-*10+ years in banking operations | Team leadership | Reporting & administrative support*
 
 </div>
 
