@@ -12,6 +12,16 @@
 
 </div>
 
+<div align="center">
+
+# Joriz Pauline Nebrija
+
+**OPERATIONS · REMOTE SUPPORT · VIRTUAL ASSISTANCE**
+
+*10+ years in banking operations | Team leadership | Reporting & administrative support*
+
+</div>
+
 ---
 
 <img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/headings/profile.svg" alt="PROFILE" width="100%">
