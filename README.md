@@ -35,10 +35,22 @@ These are practice demonstrations using fictional or illustrative information, n
 - [Virtual Assistant Task Tracker](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/va-task-tracker)
 - [Travel Research & Itinerary](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/travel-itinerary)
 
-## Find me online
+## Let's Connect
 
-- [Portfolio website](https://paula03design.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/)
-- [Email](mailto:jorizpaulinenebrija@yahoo.com)
+<p align="center">
+  <a href="https://paula03design.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-B49355?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website">
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-34312C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="mailto:jorizpaulinenebrija@yahoo.com">
+    <img src="https://img.shields.io/badge/EMAIL-Say%20Hello-8E713B?style=for-the-badge&logo=yahoomail&logoColor=white" alt="Email Paula">
+  </a>
+</p>
+
+<p align="center"><sub>Open to corporate remote opportunities and virtual assistant projects.</sub></p>
 
 *Experience and education are summarized from my resume. Sample projects use fictional data and are not actual employer or client deliverables.*
