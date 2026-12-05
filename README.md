@@ -14,7 +14,7 @@
 
 ---
 
-## Profile
+## PROFILE
 
 I’m an operations professional with **10+ years of experience** in banking and contact-center environments. My background includes team leadership, performance monitoring, process communication, reporting, transition support, escalation handling, and operational coordination.
 
@@ -22,21 +22,19 @@ I’m now bringing that experience into **corporate remote support and virtual a
 
 <div align="center">
 
-| 10+ years | 18 specialists | Remote support |
-|:---:|:---:|:---:|
-| Banking & operations experience | Team leadership experience | Practical digital work samples |
+<img src="https://img.shields.io/badge/10%2B_YEARS-B69A68?style=flat-square&labelColor=282722&color=B69A68" alt="10 plus years">
+<img src="https://img.shields.io/badge/18_SPECIALISTS-B69A68?style=flat-square&labelColor=282722&color=B69A68" alt="18 specialists">
+<img src="https://img.shields.io/badge/REMOTE_SUPPORT-B69A68?style=flat-square&labelColor=282722&color=B69A68" alt="Remote support">
+
+<sub>Banking & operations experience · Team leadership · Practical digital work samples</sub>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-## Areas of support
+## AREAS OF SUPPORT
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**CORPORATE REMOTE SUPPORT**
+**01 — CORPORATE REMOTE SUPPORT**
 
 - Operations coordination
 - Team and performance tracking
@@ -44,10 +42,7 @@ I’m now bringing that experience into **corporate remote support and virtual a
 - Process updates and quality checks
 - Customer and stakeholder support
 
-</td>
-<td width="50%" valign="top">
-
-**VIRTUAL ASSISTANCE**
+**02 — VIRTUAL ASSISTANCE**
 
 - Administrative assistance
 - Data entry and spreadsheet organization
@@ -55,55 +50,38 @@ I’m now bringing that experience into **corporate remote support and virtual a
 - Travel research and itinerary planning
 - Presentation and Canva support
 
-</td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
----
-
-## Selected work
+## SELECTED WORK
 
 <sub>Independent portfolio demonstrations using fictional or illustrative information. These are practice projects, not client engagements or employer deliverables.</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 / Travel Research & Itinerary
+### 01 / TRAVEL RESEARCH & ITINERARY
 
 A Travel VA case study covering email management, cruise research, destination comparisons, itinerary planning, and travel administration.
 
 [VIEW PROJECT ↗](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/travel-itinerary)
 
-</td>
-<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-### 02 / Remote-Work Niche Research
+### 02 / REMOTE-WORK NICHE RESEARCH
 
 A global-versus-Philippines comparison of 10 remote-work niches, reviewing demand signals, earning potential, competition indicators, and market advantage.
 
-[VIEW PROJECT ↗](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/remote-work-niche-research)
-
+[VIEW PROJECT ↗](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/remote-work-niche-research)  
 [READ FULL REPORT ↗](https://agent.tinyfish.ai/research/01a24503-e832-7742-b371-09a431cd5597)
 
-</td>
-</tr>
-<tr>
-<td colspan="2">
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-### 03 / Virtual Assistant Task Tracker
+### 03 / VIRTUAL ASSISTANT TASK TRACKER
 
 A sample workflow for organizing requests, monitoring deadlines, tracking progress, and keeping follow-ups visible.
 
 [VIEW PROJECT ↗](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/va-task-tracker)
 
-</td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
----
-
-## Professional experience
+## PROFESSIONAL EXPERIENCE
 
 **JPMorgan Chase & Co.**  
 *Cross Skill Supervisor · 2016–Present*
@@ -123,34 +101,39 @@ A sample workflow for organizing requests, monitoring deadlines, tracking progre
 
 - Worked on exceptions tracking and supported the Super Billing Team.
 
----
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
-## Education
+## EDUCATION
 
-- **BSED, Major in English** — Holy Trinity College of General Santos City
-- **BS in Nursing** — Notre Dame of Kidapawan College
+**BSED, Major in English**  
+Holy Trinity College of General Santos City
 
-## Tools & capabilities
+**BS in Nursing**  
+Notre Dame of Kidapawan College
 
-**Tools**  
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
+
+## TOOLS & CAPABILITIES
+
+**TOOLS**  
 Microsoft Excel (intermediate) · PowerPoint · Canva · ChatGPT · Tableau (beginner)
 
-**Focus areas**  
+**FOCUS AREAS**  
 Operations support · Administrative coordination · Reporting · Online research · Data organization · Travel planning · SEO fundamentals
 
 I continue to build practical skills through independent projects and hands-on learning.
 
----
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/section-divider.svg" alt="" width="100%">
 
 <div align="center">
 
-## Get in touch
+## GET IN TOUCH
 
 Open to **corporate remote opportunities** and **virtual assistant projects** where organization, accuracy, communication, and accountability matter.
 
-[PORTFOLIO](https://paula03design.github.io/) &nbsp;·&nbsp;
-[LINKEDIN](https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/) &nbsp;·&nbsp;
-[EMAIL](mailto:jorizpaulinenebrija@yahoo.com)
+<a href="https://paula03design.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-B69A68?style=flat-square&logo=googlechrome&logoColor=171715" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/"><img src="https://img.shields.io/badge/LINKEDIN-393832?style=flat-square&logo=linkedin&logoColor=F2EEE6" alt="LinkedIn"></a>
+<a href="mailto:jorizpaulinenebrija@yahoo.com"><img src="https://img.shields.io/badge/EMAIL-B69A68?style=flat-square&logo=yahoomail&logoColor=171715" alt="Email"></a>
 
 <sub>Professional experience and education are summarized from my resume. Sample projects use fictional or illustrative information and contain no confidential employer or customer data.</sub>
 
