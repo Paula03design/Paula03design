@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/new.png" alt="Joriz Pauline Nebrija | Operations and Remote Support" width="100%">
+<img src="https://raw.githubusercontent.com/Paula03design/Paula03design/main/assets/Celestial%20Remote%20Support%20Banner.png" alt="Joriz Pauline Nebrija | Operations and Remote Support" width="100%">
 
 <br>
 
