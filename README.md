@@ -1,40 +1,27 @@
-## Hi there, I'm Paula 👋
+# Joriz Pauline Nebrija
 
-<div align="center">
-  <!--  You can customize the typing text in the "lines=" section of the URL below -->
-  <!--  For an ampersand (&), use &amp; (e.g., Analytics+%26+Optimization) -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Data+Analyst+%7C+SEO+%7C+Travel+VA;Turning+Data+into+Actionable+Insights" alt="Typing SVG" />
-</div>
+**Banking Operations Professional | Corporate Remote Support | Virtual Assistant**
 
-<!-- 🔗 Update these links with your own social media and contact information -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
- <a href="https://www.facebook.com/jorizpauline.nebrija/"><img src="https://img.shields.io/badge/Facebook-Profile-orange?style=for-the-badge&logo=facebook"></a>
-   <a href="mailto:JorizPaulineNebrija@yahoo.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=yahoomail"></a>
-</p>
+I bring 10+ years of banking experience, including team leadership, operational coordination, service quality, and process-driven work. I am now applying that experience to remote opportunities in operations support, administration, reporting, and virtual assistance.
 
-## 🚀 About Me 
-With 10 years of banking experience, I've built a career on accuracy, compliance, and strong analytical thinking. I'm now shifting into the virtual/remote space, bringing skills in data analytics, presentation, and communication to the table. Adaptable and detail-driven, I'm ready to deliver the same quality and reliability I've always brought — now in a virtual capacity.
+I value accuracy, confidentiality, clear communication, organization, and dependable follow-through.
 
-When I'm not working with data, I enjoy Quality time with my kids. I love to always watch toturial and attend trainings to learn more!.
+## Areas of focus
 
-<!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://paula03design.github.io/)
-      
-## 🔭 What I'm Currently Working On 
+- **Corporate remote support:** operations coordination, administrative support, documentation, quality checks, and reporting.
+- **Virtual assistance:** data entry, spreadsheet organization, online research, travel planning, and presentation support.
+- **Tools and learning:** Microsoft Excel (intermediate), PowerPoint, Canva, ChatGPT, and Tableau (beginner); continuing to develop reporting and dashboard skills.
 
-- **Project A:** [Brief, one-line description of a project, e.g., Building a sales forecasting model in Python.]  
+## Portfolio projects
 
-## 🌱 Currently Learning 
+These are practice demonstrations using fictional or illustrative information, not client work or employer data.
 
-- Travel VA bootcamp
-- Search Engine Optimization
+- [Operations KPI Tracker](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/operations-kpi-tracker)
+- [Virtual Assistant Task Tracker](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/va-task-tracker)
+- [Travel Research & Itinerary](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/travel-itinerary)
 
-## 🛠️ Technical Skillset
+## Find me online
 
-<!-- This section uses Shields.io badges. You can customize them or create your own!-->
-<p>
-  <!-- 💡 Go to Shields.io to create your own badges -->
-  <img src="https://img.shields.io/badge/Excel-Intermediate-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Skill Badge">
-  <img src="https://img.shields.io/badge/Tableau-Beginner-E97627?style=flat&logo=tableau&logoColor=white" alt="Tableau Skill Badge">
-</p>
+- [Portfolio website](https://paula03design.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/)
+- [Email](mailto:JorizPaulineNebrija@yahoo.com)
