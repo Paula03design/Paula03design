@@ -1,28 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Joriz Pauline Nebrija | Operations and Remote Support</title>
-  <desc id="desc">An understated charcoal banner with ivory typography, champagne-gold and blush-pink accents, and fine architectural linework.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#171715"/>
-      <stop offset=".58" stop-color="#24231f"/>
-      <stop offset="1" stop-color="#302c25"/>
-    </linearGradient>
-    <linearGradient id="champagne" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#B98791"/>
-      <stop offset=".52" stop-color="#E4BFC5"/>
-      <stop offset="1" stop-color="#B69A68"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="340" fill="url(#bg)"/>
-  <rect x="26" y="26" width="1148" height="288" rx="3" fill="none" stroke="#D7A6B0" stroke-opacity=".48"/>
-  <path d="M790 26 L1078 314 M875 26 L1163 314 M705 26 L993 314" fill="none" stroke="#D7A6B0" stroke-opacity=".16"/>
-  <path d="M930 26 V314 M1010 26 V314 M1090 26 V314" stroke="#D7A6B0" stroke-opacity=".16"/>
-  <circle cx="1010" cy="170" r="116" fill="none" stroke="#D7A6B0" stroke-opacity=".24"/>
-  <circle cx="1010" cy="170" r="82" fill="none" stroke="#D7A6B0" stroke-opacity=".26"/>
-  <path d="M92 84 V254" stroke="url(#champagne)" stroke-width="3"/>
-  <text x="124" y="111" fill="#E2B8C0" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="5">OPERATIONS  /  REMOTE SUPPORT</text>
-  <text x="120" y="184" fill="#f2eee6" font-family="Georgia, 'Times New Roman', serif" font-size="57" letter-spacing=".4">Joriz Pauline Nebrija</text>
-  <path d="M124 211 H470" stroke="url(#champagne)" stroke-width="1.5"/>
-  <text x="124" y="249" fill="#d4cfc4" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2.6">VIRTUAL ASSISTANCE  ·  REPORTING  ·  ADMINISTRATIVE SUPPORT</text>
-  <text x="124" y="280" fill="#a9a397" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">ACCURACY  /  ORGANIZATION  /  DEPENDABLE SUPPORT</text>
+<title id="title">Joriz Pauline Nebrija — Galaxy profile banner</title>
+<desc id="desc">A deep-space galaxy background with violet and blush nebulae, delicate stars, champagne-gold orbit accents, and elegant ivory serif typography.</desc>
+<defs>
+  <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#090912"/><stop offset=".48" stop-color="#17101f"/><stop offset="1" stop-color="#090b16"/>
+  </linearGradient>
+  <radialGradient id="nebulaPink">
+    <stop offset="0" stop-color="#e8a5c5" stop-opacity=".75"/><stop offset=".32" stop-color="#b65d9a" stop-opacity=".42"/><stop offset="1" stop-color="#7b3a83" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="nebulaViolet">
+    <stop offset="0" stop-color="#9e8bdf" stop-opacity=".62"/><stop offset=".4" stop-color="#6651a4" stop-opacity=".34"/><stop offset="1" stop-color="#4a397d" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="nebulaGold">
+    <stop offset="0" stop-color="#d7b985" stop-opacity=".35"/><stop offset="1" stop-color="#b69a68" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="340" fill="url(#space)"/>
+<g filter="url(#blur)">
+  <ellipse cx="180" cy="80" rx="260" ry="115" fill="url(#nebulaViolet)"/>
+  <ellipse cx="980" cy="255" rx="330" ry="150" fill="url(#nebulaPink)"/>
+  <ellipse cx="700" cy="35" rx="250" ry="110" fill="url(#nebulaViolet)"/>
+  <ellipse cx="370" cy="310" rx="280" ry="100" fill="url(#nebulaPink)"/>
+  <ellipse cx="1080" cy="60" rx="210" ry="125" fill="url(#nebulaGold)"/>
+</g>
+<g fill="none" stroke="#d9a8c7" stroke-opacity=".2">
+  <path d="M-30 255 C180 40 310 40 470 170 S820 365 1230 60" stroke-width="2"/>
+  <path d="M-20 290 C190 80 330 75 500 195 S830 365 1220 105" stroke-width="1"/>
+</g>
+<g fill="#f6e9f2">
+  <circle cx="54" cy="48" r="1.5"/><circle cx="112" cy="235" r="1"/><circle cx="176" cy="32" r="1.2"/>
+  <circle cx="245" cy="290" r="1.4"/><circle cx="302" cy="78" r="1"/><circle cx="370" cy="28" r="1.3"/>
+  <circle cx="430" cy="286" r="1"/><circle cx="500" cy="52" r="1.4"/><circle cx="572" cy="310" r="1.1"/>
+  <circle cx="648" cy="24" r="1"/><circle cx="715" cy="286" r="1.3"/><circle cx="790" cy="60" r="1"/>
+  <circle cx="865" cy="310" r="1.3"/><circle cx="940" cy="35" r="1.2"/><circle cx="1010" cy="125" r="1"/>
+  <circle cx="1090" cy="290" r="1.4"/><circle cx="1150" cy="75" r="1"/>
+</g>
+<g stroke="#e5c99b" stroke-linecap="round" filter="url(#glow)">
+  <path d="M176 95 V111 M168 103 H184" stroke-width="1.2"/><path d="M1030 54 V74 M1020 64 H1040" stroke-width="1.2"/>
+  <path d="M1090 250 V266 M1082 258 H1098" stroke-width="1"/><path d="M350 245 V257 M344 251 H356" stroke-width="1"/>
+</g>
+<rect x="25" y="24" width="1150" height="292" rx="3" fill="none" stroke="#d6b98c" stroke-opacity=".42"/>
+<path d="M92 84 V254" stroke="#D5A3AE" stroke-width="2.5"/>
+<text x="124" y="111" fill="#E4BFC5" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="5">OPERATIONS  /  REMOTE SUPPORT</text>
+<text x="120" y="184" fill="#F4EBDD" font-family="Georgia, 'Times New Roman', serif" font-size="57" letter-spacing=".4">Joriz Pauline Nebrija</text>
+<path d="M124 211 H470" stroke="#D5A3AE" stroke-width="1.5"/>
+<text x="124" y="249" fill="#E8DDE0" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2.6">VIRTUAL ASSISTANCE  ·  REPORTING  ·  ADMINISTRATIVE SUPPORT</text>
+<text x="124" y="280" fill="#C7B7C3" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">ACCURACY  /  ORGANIZATION  /  DEPENDABLE SUPPORT</text>
 </svg>
