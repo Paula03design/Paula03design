@@ -34,6 +34,7 @@ These are practice demonstrations using fictional or illustrative information, n
 - [Operations KPI Tracker](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/operations-kpi-tracker)
 - [Virtual Assistant Task Tracker](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/va-task-tracker)
 - [Travel Research & Itinerary](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/travel-itinerary)
+- [Global vs. Philippines Remote-Work Niche Research](https://github.com/Paula03design/Paula03design.github.io/tree/main/projects/remote-work-niche-research) — a 10-niche market comparison with opportunity scoring, source notes, and evidence limitations.
 
 ## Let's Connect
 
