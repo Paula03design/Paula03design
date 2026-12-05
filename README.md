@@ -39,6 +39,6 @@ These are practice demonstrations using fictional or illustrative information, n
 
 - [Portfolio website](https://paula03design.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/)
-- [Email](mailto:JorizPaulineNebrija@yahoo.com)
+- [Email](mailto:jorizpaulinenebrija2@yahoo.com)
 
 *Experience and education are summarized from my resume. Sample projects use fictional data and are not actual employer or client deliverables.*
