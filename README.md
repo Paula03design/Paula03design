@@ -1,10 +1,25 @@
 # Joriz Pauline Nebrija
 
-**Banking Operations Professional | Corporate Remote Support | Virtual Assistant**
+**Cross Skill Supervisor | Banking Operations | Corporate Remote Support | Virtual Assistant**
 
-I bring 10+ years of banking experience, including team leadership, operational coordination, service quality, and process-driven work. I am now applying that experience to remote opportunities in operations support, administration, reporting, and virtual assistance.
+I bring 10+ years of experience in banking and contact center operations, including team performance management, process updates, reporting, transition support, escalation handling, and exceptions tracking. I am applying this background to remote opportunities in operations support, administration, reporting, and virtual assistance.
 
-I value accuracy, confidentiality, clear communication, organization, and dependable follow-through.
+## Professional experience
+
+- **JPMorgan Chase & Co. | Cross Skill Supervisor | 2016–Present**
+  - Team performance management for new and tenured specialists
+  - Review and publication of process updates
+  - Reporting, including monthly call evaluation reports for the Philippines and India
+  - Leadership support for a team of 18 specialists
+- **Convergys, Davao | Team Support Specialist | 2015–2016**
+  - Transition/nesting support, escalations, and employee engagement
+- **Convergys One, Manila | Contact Center Operations | 2011–2014**
+  - Exceptions tracking and Super Billing Team support
+
+## Education
+
+- BSED Major in English — Holy Trinity College of General Santos City (2010–2011)
+- BS in Nursing — Notre Dame of Kidapawan College (2006–2009)
 
 ## Areas of focus
 
@@ -25,3 +40,5 @@ These are practice demonstrations using fictional or illustrative information, n
 - [Portfolio website](https://paula03design.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/)
 - [Email](mailto:JorizPaulineNebrija@yahoo.com)
+
+*Experience and education are summarized from my resume. Sample projects use fictional data and are not actual employer or client deliverables.*
